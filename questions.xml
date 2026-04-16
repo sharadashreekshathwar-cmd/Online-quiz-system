@@ -1,0 +1,25 @@
+<quiz>
+    <question>
+        <text>What is HTML?</text>
+        <option1>Markup Language</option1>
+        <option2>Programming Language</option2>
+        <option3>Database</option3>
+        <answer>1</answer>
+    </question>
+
+    <question>
+        <text>CSS is used for?</text>
+        <option1>Structure</option1>
+        <option2>Styling</option2>
+        <option3>Logic</option3>
+        <answer>2</answer>
+    </question>
+
+    <question>
+        <text>JavaScript is used for?</text>
+        <option1>Database</option1>
+        <option2>Interactivity</option2>
+        <option3>Server</option3>
+        <answer>2</answer>
+    </question>
+</quiz>
